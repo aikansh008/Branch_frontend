@@ -1,0 +1,26 @@
+/* App styles placeholder */.layout { display: flex; height: 100vh; }
+.sidebar { width: 35%; padding: 10px; border-right: 1px solid #ccc; }
+.content { width: 65%; padding: 20px; }
+
+.message-card {
+  padding: 10px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.message-card.critical { background: #ffd6d6; }
+.message-card.high { background: #fff1c1; }
+.message-card.medium { background: #eef; }
+
+.badge { padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+.badge.critical { background: red; color: white; }
+.badge.high { background: orange; }
+.badge.medium { background: blue; color: white; }
+
+.status.open { color: gray; }
+.status.in_progress { color: orange; }
+.status.resolved { color: green; }
+
+.sla { color: red; font-weight: bold; }
+.sla-warning { color: red; font-weight: bold; }
